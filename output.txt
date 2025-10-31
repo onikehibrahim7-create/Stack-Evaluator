@@ -1,0 +1,4 @@
+ERROR: 3+5*2 -> 'Stack' object has no attribute 'size'
+ERROR: (8/4) +7*2 -> 'Stack' object has no attribute 'size'
+-----
+ERROR: 10-(2+3)*4 -> 'Stack' object has no attribute 'size'
